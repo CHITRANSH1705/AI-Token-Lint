@@ -1,1 +1,1 @@
-# AI-Token-Lint
+# AI-Token-Lint tool
